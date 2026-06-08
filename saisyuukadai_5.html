@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="UTF-8">
+  <title>他のソフトウェアの紹介</title>
+  <link href="saisyuukadai.css" rel="stylesheet" type="text/css" />
+ </head>
+
+ <body>
+    <h2>5.他のお絵描きソフトウェアの紹介</h2>
+    <p>
+        クリスタの他にもさまざまなソフトウェアがある。
+        自分が使ったことがあるソフトウェアを紹介しようと思う。
+    </p>
+
+    <br>
+
+    <h3>アイビスペイント</h3>  
+
+    <div class="profile">
+        <img src="n1.jpeg" alt="画像">
+        <p>アイビスペイントはスマートフォンでも使いやすいUIで、無料で使えるため初心者でもとっつきやすい。
+            一応有料版もあるが、広告を見ることで無課金でも十分に使うことができる。
+            アプリ内でSNSみたいな機能があって、イラスト投稿ランキングみたいなものがあったような気がする。
+        </p>
+    </div>
+    <a href="https://ibispaint.com/">アイビスペイント</a><br>
+
+    <hr>
+
+    <h3>メディバンペイント</h3>
+
+    <div class="profile">
+        <img src="n2.webp" alt="画像">
+        <p>メディバンペイントもアイビスペイントも同じように無料で使えるため、初心者でも使いやすい。
+            私は使ったことはないが、チーム制作みたいな機能があるらしい。
+            私の知人にスマホを使ってメディバンでイラストを描いている人がいるが、お上手なので十分な機能は揃っていると思われる。
+        </p>
+    </div>
+    <a href="https://medibangpaint.com/">メディバン</a><br>
+
+    <hr>
+
+    <h3>Procreate</h3>
+
+    <div class="profile">
+        <img src="n3.png" alt="画像">
+        Procreateは買い切りで1800円。
+        私も買い切り版を持っているがこのアプリはうまく使えない。
+        クリスタの方が機能が充実していると思う。（値段の通り）
+        SNSでこのアプリ使ってイラストがお上手な方がたくさんいらっしゃるが、私はこのアプリの使い方がわからないので意味がわからない。
+        塗りつぶしのやり方が永遠にわからない。
+        このアプリを使っている方は個人的にかっこいいと思っている。
+        ネガキャンみたいになってしまい申し訳ない。なんかUIがかっこいい。
+        <p>
+        </p>
+    </div>
+    <a href="https://procreate.com/jp">プロクリ</a><br>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const links = document.querySelectorAll("a");
+    
+            links.forEach(link => {
+                link.addEventListener("click", function (event) {
+                    const ok = confirm("外部サイトへ移動します。よろしいですか？");
+                    if (!ok) {
+                        event.preventDefault();
+                    }
+                });
+            });
+        });
+    </script>
+    
+ </body>
+</html>

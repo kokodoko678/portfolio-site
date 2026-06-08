@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="UTF-8">
+  <title>紹介</title>
+  <link href="saisyuukadai.css" rel="stylesheet" type="text/css" />
+ </head>
+
+ <body>
+    <h1>クリップスタジオペイントについて</h1>
+
+    <hr>
+
+    <h2>1.クリップスタジオペイントとは</h2>
+    <p class = "ex1">
+        クリップスタジオペイント（正式名称：CLIP STUDIO PAINT)(略称：クリスタ）はイラスト、漫画、アニメーション制作に特化したソフトウェア。自然な描き味とプロも使用する豊富な機能が特徴で、PC、タブレット、スマートフォンなどさまざまなデバイスで利用できる。<br>
+        （これからはクリスタと呼んでいく）
+    </p>
+
+    <br>
+
+    <img src="picture_1.png"><br>
+
+    <br>
+
+    <a href="https://www.clipstudio.net/ja/">クリスタ公式ページ</a><br>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const links = document.querySelectorAll("a");
+    
+            links.forEach(link => {
+                link.addEventListener("click", function (event) {
+                    const ok = confirm("外部サイトへ移動します。よろしいですか？");
+                    if (!ok) {
+                        event.preventDefault();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

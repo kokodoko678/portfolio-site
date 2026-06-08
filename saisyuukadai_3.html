@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="UTF-8">
+  <title>描き方</title>
+  <link href="saisyuukadai.css" rel="stylesheet" type="text/css" />
+ </head>
+
+ <body>
+    <h2>3.イラストの描き方</h2>
+    <p>ここからは実際にイラストの制作過程を使ってさらに細かい機能と使い方を紹介しようと思う。<br>
+        例として簡単なリンゴのイラストを使って説明する。（Webページ作者が書きました。）
+    </p>
+
+    <div class="profile">
+        <img src="p1.jpg" alt="画像">
+        <p class = "ex1">
+            ①最初のラフ。<br>
+            ここでイラストの雰囲気や構図を決める。
+            細かく描き込むと後が楽だが、ここでは少し雑で良い。
+        </p>
+    </div>
+
+    <br>
+
+    <div class="profile">
+        <img src="p2.jpg" alt="画像">
+        <p class = "ex2">
+            ②線画。<br>
+            ①の段階では鉛筆の描き味に似たペンで書いたが、ここではボールペン見たいなペンを使う。
+            経験則からするとあんまり丁寧に書こうとすると時間がかかったり、手が震えたりするため、少し雑でも良い。<br>
+            部分的に線の細さを変えるとイラストから得られる情報量が増えて魅力的なイラストに見える。
+            今回の例だとヘタ周りのリンゴの窪み。
+        </p>
+    </div>
+
+    <br>
+
+    <div class="profile">
+        <img src="p3.jpg" alt="画像">
+        <p class = "ex1">
+            ③色塗り。<br>
+            ③の段階では色塗りというよりか、色置きみたいな感覚。<br>
+            色選びも与える印象が変わるため重要。私はあまり彩度の高い色は扱いにくいため選ばない。
+        </p>    
+    </div>
+
+    <br>
+
+    <div class="profile">
+        <img src="p4.jpg" alt="画像">
+        <p class = "ex2">
+            ④色塗り2<br>
+            主に影をつける。
+            乗算レイヤーを使うとめちゃくちゃ楽。
+            全体のコントラストのバランスを見ながら色を塗る。<br>
+            線画の色を一部変えるなどの調整を行う。<br>
+            <a href="https://www.clip-studio.com/clip_site/support/help/detail/svc/53/tid/71908">乗算レイヤーについてはこちら</a>
+        </p>  
+    </div>
+
+    <br>
+
+    <p>
+        今回はポップ調のイラストとして仕上げたが、
+        同じラフからでも線画で異なるタッチのペンを使ったり、異なる赤を使ったりすると全く違った印象のイラストが描ける。<br>
+        また、色塗りの際今回は色ムラのないペンを使ったが、水彩絵の具のように描けるペンを使うと、アナログ調でおしゃれなイラストが描ける。
+    </p>
+
+    <img src ="p6.jpg"><br>
+
+
+    <!--
+    <p class = "ex2">
+        ⑥調整<br>
+        線画の色を一部変えるなどの調整を行う。
+    </p>
+    -->
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const links = document.querySelectorAll("a");
+    
+            links.forEach(link => {
+                link.addEventListener("click", function (event) {
+                    const ok = confirm("外部サイトへ移動します。よろしいですか？");
+                    if (!ok) {
+                        event.preventDefault();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

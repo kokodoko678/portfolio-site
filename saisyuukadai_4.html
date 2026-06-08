@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="UTF-8">
+  <title>プラン紹介</title>
+  <link href="saisyuukadai.css" rel="stylesheet" type="text/css" />
+ </head>
+
+ <body>
+    <h2>4.クリスタのプラン紹介</h2>
+    <p>
+        クリップスタジオには何種類かプランがある。
+        <a href="https://www.clipstudio.net/ja/lineup/">こちら詳細</a>
+    </p>
+
+    <table>
+        <caption>クリップスタジオペイントのプラン</caption>
+        <tr>
+          <th>名前</th>
+          <th>値段<br>（一括払い）</th>
+          <th>特徴</th>
+        </tr>
+        <tr>
+          <th>CLIP STUDIO PAINT EX</th>
+          <td>26900円</td>
+          <td>一番多種類の機能が使えるプラン。
+            基本的な描画機能に加えてページ管理やプロ向けのアニメーション制作機能などクリスタのすべての機能が利用できる。</td>
+        </tr>
+        <tr>
+          <th>CLIP STUDIO PAINT PRO</th>
+          <td>6400円</td>
+          <td>スタンダードなプラン。
+            イラスト描くだけならこのプランで良いと思う。
+            私もこのプランで描いている気がする。
+          </td>
+        </tr>
+
+        <tr>
+            <th>CLIP STUDIO PAINT DEBUT</th>
+            <td>販売なし<br>（Pixivプレミアム会員や特典で提供）</td>
+            <td>基本的な描画機能が揃っているが、EXやPROに比べると機能は制限されている。
+            </td>
+          </tr>
+    </table>
+
+    <p>
+        他にもサブスクのプランがあり、月額・年額のプランがある。
+    </p>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+          const links = document.querySelectorAll("a");
+  
+          links.forEach(link => {
+              link.addEventListener("click", function (event) {
+                  const ok = confirm("外部サイトへ移動します。よろしいですか？");
+                  if (!ok) {
+                      event.preventDefault();
+                  }
+              });
+          });
+      });
+  </script>
+ </body>
+</html>

@@ -1,0 +1,42 @@
+p.ex1{
+    padding: 20px 10px 20px 10px;
+    border-left: 5px solid rgb(86, 189, 121);
+}
+
+p.ex2{
+    padding: 20px 10px 20px 10px;
+    border-left: 5px solid rgb(45, 187, 215);
+}
+
+table{
+    border-collapse: collapse;
+}
+
+th, td{
+    border: solid 1px;
+    padding: 5px 20px;
+}
+
+th{
+    background-color: rgb(45, 215, 181);
+}
+
+img {
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+}
+
+body{
+    background-color:rgb(255, 240, 240);
+}
+
+.profile {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .profile img {
+    width: 200px;
+    height: auto;
+  }
